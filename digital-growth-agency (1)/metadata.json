@@ -1,0 +1,6 @@
+{
+  "name": "Digital Growth Agency",
+  "description": "Premium full-service digital marketing agency landing page featuring interactive service showcases, portfolio case studies, ROI pricing tools, live chat widget, and SEO optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
